@@ -82,6 +82,7 @@ Asaas::charging()->usingToken($apiKey)->create($charging);
 |                    |                                     Resgatar o saldo de uma conta                                     |     ✔️     |
 |                    |                                        Estatísticas de Splits                                         |     ✔️     |
 |                    |                                        Customização de fatura                                         |     ✔️     |
+|                    |                 [Exclusão de subconta BaaS](https://docs.asaas.com/reference/excluir-subconta-baas)                  |     ✔️     |
 | **Cobranças**      |                                                                                                       |            |
 |                    |                                         Criação de cobranças                                          |     ✔️     |
 |                    |                                Buscar informações da cobrança pelo Id                                 |     ✔️     |

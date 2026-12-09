@@ -5,6 +5,7 @@ namespace Jetimob\Asaas\Contracts;
 use Jetimob\Asaas\Api\Account\AccountBalanceResponse;
 use Jetimob\Asaas\Api\Account\CreateAccountResponse;
 use Jetimob\Asaas\Api\Account\CreatePixKeyResponse;
+use Jetimob\Asaas\Api\Account\DeleteAccountResponse;
 use Jetimob\Asaas\Api\Account\FinancialTransactionsResponse;
 use Jetimob\Asaas\Api\Account\FindAccountResponse;
 use Jetimob\Asaas\Api\Account\FindPendingDocumentsResponse;
@@ -39,4 +40,6 @@ interface AccountApiInterface
     public function sendDocument(ValidationDocument $document, string $id): SendDocumentResponse;
 
     public function financialTransactions(int $offset, int $limit, string $startDate, string $finishDate): FinancialTransactionsResponse;
+
+    public function delete(?string $removeReason = null): DeleteAccountResponse;
 }
