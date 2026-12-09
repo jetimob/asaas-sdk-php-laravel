@@ -110,4 +110,17 @@ class AccountApi extends AbstractApi implements AccountApiInterface
             FinancialTransactionsResponse::class
         );
     }
+
+    /**
+     * Exclui a subconta BaaS dona do token em uso, de forma irreversível. Deve ser chamado com o token da subconta
+     * ({@see usingToken()}).
+     *
+     * {@see https://docs.asaas.com/reference/excluir-subconta-baas}
+     */
+    public function delete(?string $removeReason = null): DeleteAccountResponse
+    {
+        return $this->mappedRequest('delete', 'myAccount/', DeleteAccountResponse::class, [
+            RequestOptions::QUERY => array_filter(['removeReason' => $removeReason]),
+        ]);
+    }
 }

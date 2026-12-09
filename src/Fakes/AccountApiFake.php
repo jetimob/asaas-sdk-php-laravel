@@ -8,6 +8,7 @@ use Jetimob\Asaas\Api\Account\AccountBalanceResponse;
 use Jetimob\Asaas\Api\Account\AccountResponse;
 use Jetimob\Asaas\Api\Account\CreateAccountResponse;
 use Jetimob\Asaas\Api\Account\CreatePixKeyResponse;
+use Jetimob\Asaas\Api\Account\DeleteAccountResponse;
 use Jetimob\Asaas\Api\Account\FindAccountResponse;
 use Jetimob\Asaas\Api\Account\FindPendingDocumentsResponse;
 use Jetimob\Asaas\Api\Account\FindWalletsResponse;
@@ -74,5 +75,10 @@ class AccountApiFake extends AbstractFakeApi implements AccountApiInterface
     public function createPixKey(PixAddressKeyType $type): CreatePixKeyResponse
     {
         throw new \Exception('Not implemented');
+    }
+
+    public function delete(?string $removeReason = null): DeleteAccountResponse
+    {
+        return DeleteAccountResponse::deserialize(['observations' => 'Conta encerrada com sucesso.']);
     }
 }

@@ -2,6 +2,63 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.10.0.0](https://github.com/jetimob/asaas-sdk-php-laravel/compare/v1.9.0.0...v1.10.0.0) (2026-12-09)
+
+
+### Features
+
+* exclusão de subconta BaaS: `Asaas::account()->usingToken($apiKeyDaSubconta)->delete($removeReason)` (`DELETE /v3/myAccount/`), com retorno em `DeleteAccountResponse`
+
+## [1.9.0.0](https://github.com/jetimob/asaas-sdk-php-laravel/compare/v1.8.1.0...v1.9.0.0) (2026-06-09)
+
+
+### Features
+
+* adiciona suporte campo externalReference ([0fc1756](https://github.com/jetimob/asaas-sdk-php-laravel/commit/0fc17563cd3e51bc4947f14c0adc370ff4617fe9))
+
+## [1.8.1.0](https://github.com/jetimob/asaas-sdk-php-laravel/compare/v1.8.0.0...v1.8.1.0) (2026-01-06)
+
+
+### Features
+
+* add companyName parameter to commercialInfo ([5de7de2](https://github.com/jetimob/asaas-sdk-php-laravel/commit/5de7de244abeb73dc96b119b313c75d057b8f775))
+
+## [1.8.0.0](https://github.com/jetimob/asaas-sdk-php-laravel/compare/v1.7.3.1...v1.8.0.0) (2025-11-12)
+
+
+### Bug Fixes
+
+* Adicionar novos tipos de documentos da Asaas ([f913397](https://github.com/jetimob/asaas-sdk-php-laravel/commit/f913397957ad8a8df592e4f570777cbbee661c70))
+
+## [1.7.3.1](https://github.com/jetimob/asaas-sdk-php-laravel/compare/v1.7.3...v1.7.3.1) (2025-06-17)
+
+
+### Bug Fixes
+
+* fix AccountNumberResponse extension from EntityResponse ([c744a36](https://github.com/jetimob/asaas-sdk-php-laravel/commit/c744a3629c54ee5c6a253ff8baf994a633c61832))
+
+## [1.7.3](https://github.com/jetimob/asaas-sdk-php-laravel/compare/v1.7.2...v1.7.3) (2025-06-16)
+
+
+### Features
+
+* implements retrieve account number ([a41b614](https://github.com/jetimob/asaas-sdk-php-laravel/commit/a41b614f3cc28f26f3aab87c55bbacf3f911183c))
+
+## [1.7.2](https://github.com/jetimob/asaas-sdk-php-laravel/compare/v1.7.1...v1.7.2) (2025-06-11)
+
+
+### Features
+
+* implements commercial info endpoints ([cff35f4](https://github.com/jetimob/asaas-sdk-php-laravel/commit/cff35f41c76286d25cf8238d23ec6da16824288b))
+
+## [1.7.1](https://github.com/jetimob/asaas-sdk-php-laravel/compare/v1.7.0...v1.7.1) (2025-04-15)
+
+
+### Features
+
+* implements account financial transactions ([c6009b3](https://github.com/jetimob/asaas-sdk-php-laravel/commit/c6009b37f67e1ef13f6fedbe149122caa623370c))
+* implements type float for value and balance attributes at FinancialTransaction entity ([b0ccb51](https://github.com/jetimob/asaas-sdk-php-laravel/commit/b0ccb51578d075189336f22f43509b9fb8b48682))
+
 ## [1.7.0](https://github.com/jetimob/asaas-sdk-php-laravel/compare/v1.6.0...v1.7.0) (2024-11-25)
 
 

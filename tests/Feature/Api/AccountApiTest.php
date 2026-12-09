@@ -6,6 +6,7 @@ use Illuminate\Http\Testing\File;
 use Jetimob\Asaas\Api\Account\AccountApi;
 use Jetimob\Asaas\Api\Account\AccountBalanceResponse;
 use Jetimob\Asaas\Api\Account\CreateAccountResponse;
+use Jetimob\Asaas\Api\Account\DeleteAccountResponse;
 use Jetimob\Asaas\Api\Account\FindAccountResponse;
 use Jetimob\Asaas\Entity\Account\InvoiceCustomization;
 use Jetimob\Asaas\Facades\Asaas;
@@ -103,5 +104,17 @@ class AccountApiTest extends AbstractTestCase
         $response = $this->api->customizeInvoice($customization);
 
         $this->assertSame(200, $response->getStatusCode());
+    }
+
+    #[Test]
+    public function shouldDeleteSubAccountSuccessfully(): void
+    {
+        $account = $this->createAccount();
+
+        $response = $this->api->usingToken($account->getApiKey())->delete('Teste do SDK');
+
+        $this->assertSame(200, $response->getStatusCode());
+        $this->assertInstanceOf(DeleteAccountResponse::class, $response);
+        $this->assertNotEmpty($response->getObservations());
     }
 }
